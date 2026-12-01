@@ -120,6 +120,7 @@ public class Ahorcado {
 
     /**
      * Mejora 3: dibuja el muñeco del ahorcado en ASCII según el número de fallos.
+     * Cada etapa muestra una parte más del cuerpo del muñeco ahorcado.
      */
     private static String dibujo(int fallos) {
         String[] dibujos = {
